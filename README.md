@@ -17,32 +17,32 @@ npm 11 or newer also works (`npm install`, then `npm run dev`). npm 10 fails dur
 
 Other scripts:
 
-| Script           | What it does              |
-| ---------------- | ------------------------- |
-| `pnpm typecheck` | Type-checks the project   |
-| `pnpm test`      | Runs the tests            |
-| `pnpm build`     | Type-checks and builds    |
+| Script           | What it does            |
+| ---------------- | ----------------------- |
+| `pnpm typecheck` | Type-checks the project |
+| `pnpm test`      | Runs the tests          |
+| `pnpm build`     | Type-checks and builds  |
 
 ## The scenario
 
-You have just joined the team that owns this checkout page. It was built quickly, by several people, and it mostly works. Customers have reported a few problems, and the team wants to add features to it.
+You have just joined the team that owns this checkout page. It was built quickly, by several people, and it mostly works. The team wants to add features to it.
 
-Some of the problems in this code are there on purpose. Not everything is wrong, and part of the exercise is telling the two apart.
+We wrote this code for the interview, and it is deliberately imperfect, the way inherited code usually is. Not everything is wrong, and part of the exercise is telling the two apart.
 
 ## What we will do
 
 The hands-on part takes 35 to 40 minutes:
 
-| Step | Time | What happens |
-| ---- | ---- | ------------ |
-| 1. Read | 8 min | You read the code and use the page on your own. We stay quiet. |
-| 2. Feedback | 10 min | Tell us what you found. Sort it into what you would block, what you would fix soon, and what you would leave alone. |
-| 3. Fix | 10 min | Pick what matters most and fix it. |
-| 4. Build | 10 min | We give you a small feature to add. |
+| Step       | Time   | What happens                                                                                           |
+| ---------- | ------ | ------------------------------------------------------------------------------------------------------ |
+| 1. Read    | 10 min | You read the code on your own, and run the page if you like.                                           |
+| 2. Discuss | 10 min | We talk about how it is built: what you see as its biggest problems, and what you would do about them. |
+| 3. Fix     | 8 min  | Pick one of the problems you raised and fix it, or make a start on it.                                 |
+| 4. Build   | 10 min | We give you a small feature to add, and a second one if there is time.                                 |
 
 You are not expected to finish everything, or to find everything. We care more about how you decide than how much you type, so talk us through your thinking.
 
-Work the way you normally do, including any AI tools you normally use.
+For the reading and the discussion, please work without AI tools: we want to hear how you read code. From the fix step onwards, work the way you normally do, including any AI tools you normally use.
 
 ## Things to know
 
