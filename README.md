@@ -51,7 +51,3 @@ For the reading and the discussion, please work without AI tools: we want to hea
 - Each API call is logged to the browser console, since nothing shows up in the network tab.
 - Promo codes you can try: `WELCOME10` and `SAVE20`.
 - Stack: React 19, TypeScript, Vite and Vitest. Testing Library and jsdom are set up, so component tests work out of the box. You may add libraries if you can say why.
-
-## Before the interview
-
-Please make sure the app installs and runs on your machine. You are welcome to read the code beforehand, but you don't need to prepare anything.
