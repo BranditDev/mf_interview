@@ -164,8 +164,9 @@ export const api = {
     return clone(db.budget)
   },
 
+  // Charges request.card for request.total and creates the order.
   async placeOrder(request: OrderRequest): Promise<Order> {
-    log('POST', '/orders', `total=${request.total}`)
+    log('POST', '/orders', `total=${request.total} card=${JSON.stringify(request.card)}`)
     await wait(1400)
 
     for (const line of request.items) {

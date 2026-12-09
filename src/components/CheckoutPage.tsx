@@ -1,11 +1,12 @@
 import { useEffect, useState } from 'react'
 import { api } from '../api/client'
-import type { Address, CartItem, Portal } from '../api/types'
+import type { Address, CardDetails, CartItem, Portal } from '../api/types'
 import { formatMoney } from '../utils/money'
 import AddressSelector from './AddressSelector'
 import CartLineItem from './CartLineItem'
 import OrderConfirmation from './OrderConfirmation'
 import OrderSummary from './OrderSummary'
+import PaymentForm from './PaymentForm'
 import ShippingRates from './ShippingRates'
 
 interface Props {
@@ -35,6 +36,7 @@ export default function CheckoutPage({ portalId }: Props) {
   const [total, setTotal] = useState(0)
 
   const [poNumber, setPoNumber] = useState('')
+  const [card, setCard] = useState<CardDetails>({ name: '', number: '', expiry: '', cvc: '' })
   const [placing, setPlacing] = useState(false)
   const [order, setOrder] = useState<any>(null)
 
@@ -170,6 +172,7 @@ export default function CheckoutPage({ portalId }: Props) {
         shippingRateId: selectedRateId,
         promoCode: promoCode,
         poNumber: poNumber,
+        card: card,
         total: total
       })
       setOrder(result)
@@ -226,9 +229,14 @@ export default function CheckoutPage({ portalId }: Props) {
             />
           </section>
 
+          <section className="panel">
+            <h2>4. Payment</h2>
+            <PaymentForm card={card} onChange={setCard} />
+          </section>
+
           {portal.id === 'harbor' && (
             <section className="panel">
-              <h2>4. Purchase order</h2>
+              <h2>5. Purchase order</h2>
               <input
                 className="po-input"
                 placeholder="PO number"

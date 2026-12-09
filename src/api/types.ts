@@ -60,6 +60,13 @@ export interface Budget {
   balance: number
 }
 
+export interface CardDetails {
+  name: string
+  number: string
+  expiry: string
+  cvc: string
+}
+
 export interface OrderRequest {
   items: { id: string; quantity: number }[]
   addressId: string
@@ -67,6 +74,7 @@ export interface OrderRequest {
   promoCode?: string
   poNumber?: string
   budgetApplied?: number
+  card: CardDetails
   total: number
 }
 
